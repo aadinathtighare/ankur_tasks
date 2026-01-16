@@ -1,0 +1,6 @@
+node_modules folder don't push to gitLab (remote repo).
+after push code to gitLab 1 link is generated that u need to copy & send to ur Team Lead 
+add reviewer (TL) then raise merge request.
+
+use Gitbash cli tool for above.
+create ur own feature branch , u can not push to main branch
